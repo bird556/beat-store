@@ -52,6 +52,7 @@ import SingleBeatPack from '../pages/Packs/SingleBeatPack';
 import Maintenance from '../pages/Maintenance';
 import FaqsPage from '../pages/FaqsPage';
 import Galaxy from './components/ui/ReactBits/Galaxy';
+import MembershipJoin from '../pages/Membership/MembershipJoin';
 // Create a wrapper component that uses useLocation
 function AppContent() {
   const headerText = 'text-2xl';
@@ -136,6 +137,8 @@ function AppContent() {
                 <Route path="/faqs" element={<FaqsPage />} />
                 {/* Login */}
                 <Route path="/admin" element={<Login />} />
+                {/* MEMBERSHIP JOIN */}
+                <Route path="/membership" element={<MembershipJoin />} />
               </>
             ) : (
               <Route path="*" element={<Maintenance />} />

@@ -98,13 +98,6 @@ const Navbar = () => {
         <div className="max-w-7xl mx-auto flex items-center justify-between px-4 py-4">
           {/* Logo */}
           <NavLink to="/" className="flex items-center">
-            {/* <Image
-              src={BirdieLogo}
-              alt="Birdie Bands Logo"
-              width={200}
-              height={200}
-            /> */}
-            {/* <img className="w-48" src={BirdieLogo} alt="Birdie Bands Logo" /> */}
             <img
               className="w-32 pointer !pointer-events-none"
               src={BirdieLogo}
@@ -161,6 +154,20 @@ const Navbar = () => {
                 Sound Kits
               </li>
             </NavLink> */}
+            <NavLink
+              className={({ isActive }) =>
+                `!bg-transparent hover:!border-transparent ${
+                  isActive
+                    ? '!text-green-400 border-b-2 border-black dark:border-white/55 drop-shadow-[0_0_4px_white]'
+                    : 'text-foreground'
+                }`
+              }
+              to="/membership"
+            >
+              <li className="text-foreground hover:text-green-400 transition-colors">
+                Membership
+              </li>
+            </NavLink>
             {/* <NavLink
               to="/about"
               className="!bg-transparent hover:!border-transparent"
